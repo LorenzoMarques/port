@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "title": "Lorenzo Marques — Full-Stack Developer",
+    "description": "Portfolio of Lorenzo Marques: full-stack developer with NestJS, Next.js, React, Python, Django, and AWS.",
+    "resumeTitle": "Resume — Lorenzo Marques"
+  },
+  "nav": {
+    "experience": "Experience",
+    "skills": "Skills",
+    "education": "Education",
+    "courses": "Courses",
+    "projects": "Projects",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "ctaWhatsapp": "WhatsApp",
+    "ctaGithub": "GitHub",
+    "ctaLinkedin": "LinkedIn",
+    "ctaResume": "Download resume"
+  },
+  "sections": {
+    "experience": "Work experience",
+    "skillsTitle": "Tools I master",
+    "skillCategories": {
+      "languages": "Languages",
+      "technologies": "Technologies",
+      "methodologies": "Methodologies",
+      "other": "Other"
+    },
+    "education": "Education",
+    "courses": "Additional courses",
+    "projects": "Public projects",
+    "projectsSubtitle": "Repositories synced from GitHub",
+    "projectsError": "Could not load repositories right now.",
+    "projectsEmpty": "No public repositories found.",
+    "viewRepo": "View repository",
+    "stars": "Stars",
+    "forks": "Forks"
+  },
+  "resume": {
+    "pageTitle": "Resume",
+    "backToPortfolio": "Back to portfolio",
+    "printHint": "Use the button below to save as PDF (Print → Save as PDF).",
+    "printBrowserFooterHint": "This site cannot default \"Headers and footers\" to off (browsers do not allow that). In Print → More settings: if \"Headers and footers\" is checked, turn it off — that removes the extra date, URL, and page numbers from the PDF.",
+    "savePdf": "Save as PDF",
+    "summary": "Professional summary",
+    "experience": "Experience",
+    "education": "Education",
+    "courses": "Additional courses",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "language": {
+    "switchToEn": "English",
+    "switchToPt": "Português",
+    "aria": "Change language"
+  },
+  "theme": {
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}

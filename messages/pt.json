@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "title": "Lorenzo Marques — Desenvolvedor Full-Stack",
+    "description": "Portfólio de Lorenzo Marques: desenvolvedor full-stack com NestJS, Next.js, React, Python, Django e AWS.",
+    "resumeTitle": "Currículo — Lorenzo Marques"
+  },
+  "nav": {
+    "experience": "Experiência",
+    "skills": "Habilidades",
+    "education": "Formação",
+    "courses": "Cursos",
+    "projects": "Projetos",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu"
+  },
+  "hero": {
+    "ctaWhatsapp": "WhatsApp",
+    "ctaGithub": "GitHub",
+    "ctaLinkedin": "LinkedIn",
+    "ctaResume": "Baixar currículo"
+  },
+  "sections": {
+    "experience": "Experiência profissional",
+    "skillsTitle": "Ferramentas que domino",
+    "skillCategories": {
+      "languages": "Linguagens",
+      "technologies": "Tecnologias",
+      "methodologies": "Metodologias",
+      "other": "Outros"
+    },
+    "education": "Formação acadêmica",
+    "courses": "Cursos complementares",
+    "projects": "Projetos públicos",
+    "projectsSubtitle": "Repositórios atualizados via GitHub",
+    "projectsError": "Não foi possível carregar os repositórios agora.",
+    "projectsEmpty": "Nenhum repositório público encontrado.",
+    "viewRepo": "Ver repositório",
+    "stars": "Estrelas",
+    "forks": "Forks"
+  },
+  "resume": {
+    "pageTitle": "Currículo",
+    "backToPortfolio": "Voltar ao portfólio",
+    "printHint": "Use o botão abaixo para salvar em PDF (Imprimir → Salvar como PDF).",
+    "printBrowserFooterHint": "O site não pode deixar \"Cabeçalhos e rodapés\" desmarcado por padrão (o navegador não permite). No diálogo Imprimir → Mais definições: se \"Cabeçalhos e rodapés\" estiver marcado, desmarque — assim evita data, URL e numeração extra no PDF.",
+    "savePdf": "Salvar como PDF",
+    "summary": "Resumo profissional",
+    "experience": "Experiência",
+    "education": "Formação",
+    "courses": "Cursos complementares",
+    "skills": "Habilidades",
+    "contact": "Contato"
+  },
+  "language": {
+    "switchToEn": "English",
+    "switchToPt": "Português",
+    "aria": "Alterar idioma"
+  },
+  "theme": {
+    "switchToLight": "Ativar modo claro",
+    "switchToDark": "Ativar modo escuro"
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados."
+  }
+}
