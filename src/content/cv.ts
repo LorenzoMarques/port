@@ -46,8 +46,6 @@ export const personal = {
     pt: "Campina Grande, PB",
     en: "Campina Grande, PB, Brazil",
   },
-  phoneDisplay: "+55 (53) 99145-8224",
-  phoneWhatsapp: "5553991458224",
   email: "lorenzo.marques246@gmail.com",
   githubUrl: "https://github.com/lorenzomarques",
   linkedinUrl: "https://www.linkedin.com/in/lorenzo-marques246",

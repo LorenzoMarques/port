@@ -3,7 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { personal, summary } from "@/content/cv";
 import { buttonVariants } from "@/components/ui/button-variants";
 import { cn } from "@/lib/utils";
-import { MessageCircle, FileText } from "lucide-react";
+import { FileText } from "lucide-react";
 import { SiGithub } from "react-icons/si";
 import { LuLinkedin } from "react-icons/lu";
 
@@ -27,18 +27,6 @@ export async function HeroSection({ locale }: Props) {
           {text}
         </p>
         <div className="mt-10 flex flex-wrap gap-3">
-          <a
-            href={`https://wa.me/${personal.phoneWhatsapp}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={cn(
-              buttonVariants({ size: "lg" }),
-              "bg-teal-700 text-white hover:bg-teal-800",
-            )}
-          >
-            <MessageCircle className="mr-2 h-4 w-4" />
-            {t("ctaWhatsapp")}
-          </a>
           <a
             href={personal.githubUrl}
             target="_blank"

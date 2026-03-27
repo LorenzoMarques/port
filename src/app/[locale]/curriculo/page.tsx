@@ -80,13 +80,6 @@ export default async function ResumePage({ params }: Props) {
             <p>{personal.city[l]}</p>
             <p>
               <a
-                className="text-teal-600 underline decoration-teal-600/40 underline-offset-2 hover:text-teal-500 dark:text-teal-400 dark:decoration-teal-400/40 print:text-slate-900"
-                href={`tel:+${personal.phoneWhatsapp}`}
-              >
-                {personal.phoneDisplay}
-              </a>
-              {" · "}
-              <a
                 className="text-teal-600 underline decoration-teal-600/40 underline-offset-2 hover:text-teal-500 dark:text-teal-400 print:text-slate-900"
                 href={`mailto:${personal.email}`}
               >
